@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Sally Nedal Khalil Nashwan — 162384</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0d2b4d;
+      --card: #103a66;
+      --accent: #6ec1ff;
+      --text: #eef6ff;
+      --muted: #b9d6ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(1200px 800px at 80% -10%, #1b4f86 0%, var(--bg) 55%), var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    nav {
+      width: 100%;
+      background-color: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 12px;
+      padding: 12px;
+      text-align: center;
+      margin-bottom: 28px;
+    }
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 600;
+    }
+    nav a:hover { text-decoration: underline; }
+
+    .wrap {
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 18px;
+      padding: 30px 24px;
+      width: min(700px, 100%);
+      box-shadow: 0 10px 30px rgba(0,0,0,.25);
+    }
+
+    h1 {
+      text-align: center;
+      color: var(--accent);
+      margin-top: 0;
+      font-weight: 700;
+    }
+
+    form { display: grid; gap: 14px; }
+
+    label { font-weight: 600; color: var(--text); }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid rgba(255,255,255,.25);
+      border-radius: 10px;
+      background: rgba(255,255,255,.08);
+      color: var(--text);
+      font-size: 1rem;
+    }
+
+    input::placeholder, textarea::placeholder {
+      color: var(--muted);
+    }
+
+    button {
+      padding: 12px 16px;
+      border: none;
+      border-radius: 10px;
+      background: var(--accent);
+      color: var(--bg);
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.2s ease-in-out;
+    }
+    button:hover { background: #8fd3ff; }
+
+    footer {
+      margin-top: 24px;
+      text-align: center;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="contact.html">Contact Me</a>
+  </nav>
+
+  <div class="wrap">
+    <h1>Contact Me 🇯🇴</h1>
+    <form id="contactForm" novalidate>
+      <div>
+        <label for="fullName">Full Name</label>
+        <input id="fullName" name="fullName" type="text" placeholder="Your name" required />
+      </div>
+
+      <div>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="name@example.com" required />
+      </div>
+
+      <div>
+        <label for="country">Country 🇯🇴</label>
+        <select id="country" name="country" required>
+          <option value="">-- Select --</option>
+          <option selected>🇯🇴 Jordan</option>
+          <option>🇸🇦 Saudi Arabia</option>
+          <option>🇦🇪 UAE</option>
+          <option>🇪🇬 Egypt</option>
+          <option>🌍 Other</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="comments">Comments</label>
+        <textarea id="comments" name="comments" rows="5" placeholder="Write your message..." required></textarea>
+      </div>
+
+      <button type="submit">Submit</button>
+    </form>
+    <footer>University ID: <strong>162384</strong> — Sally Nedal Khalil Nashwan</footer>
+  </div>
+
+  <script>
+document.getElementById('contactForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+
+  const fullName = document.getElementById('fullName').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const country = document.getElementById('country').value;
+  const comments = document.getElementById('comments').value.trim();
+
+  if (!fullName || !email || !country || !comments) {
+    alert('Please fill in all fields before submitting.');
+    return;
+  }
+
+  const emailOK = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  if (!emailOK) {
+    alert('Please enter a valid email address.');
+    return;
+  }
+
+  alert('Form submitted successfully!');
+  this.reset();
+});
+</script>
+
+</body>
+</html>

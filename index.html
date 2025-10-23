@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sally Nedal Khalil Nashwan — 162384</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+
+    nav {
+      width: 100%;
+      background-color: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 12px;
+      padding: 12px;
+      text-align: center;
+      margin-bottom: 28px;
+    }
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 600;
+    }
+    nav a:hover { text-decoration: underline; }
+
+    :root {
+      --bg: #0d2b4d; --card: #103a66; --accent: #6ec1ff;
+      --text: #eef6ff; --muted: #b9d6ff;
+    }
+    *{box-sizing:border-box} html,body{height:100%}
+    body{
+      margin:0;font-family:'Poppins',sans-serif;color:var(--text);line-height:1.8;
+      background: radial-gradient(1200px 800px at 80% -10%, #1b4f86 0%, var(--bg) 55%), var(--bg);
+      display:flex;align-items:flex-start;justify-content:center;padding:32px;
+    }
+    .container{width:min(1000px,100%)}
+    header{display:grid;grid-template-columns:140px 1fr;gap:24px;align-items:center;
+      background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.15);
+      border-radius:20px;padding:20px;backdrop-filter:blur(6px);
+      box-shadow:0 10px 30px rgba(0,0,0,.25)}
+    .avatar{width:140px;height:140px;border-radius:16px;object-fit:cover;border:2px solid rgba(255,255,255,.25)}
+    h1{margin:0 0 8px;font-weight:700;letter-spacing:.2px}
+    .meta{margin:0;color:var(--muted)}
+    .tag{display:inline-block;font-size:.9rem;padding:.25rem .6rem;margin:.25rem .25rem 0 0;
+      border:1px solid rgba(255,255,255,.18);border-radius:999px;background:rgba(255,255,255,.06)}
+    section{margin-top:28px}
+    .card{background:var(--card);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:18px 20px}
+    ul{margin:0;padding-inline-start:1.2rem}
+    table{width:100%;border-collapse:collapse;margin-top:8px}
+    th,td{padding:12px;text-align:left}
+    thead th{color:var(--muted);font-weight:600;border-bottom:1px solid rgba(255,255,255,.18)}
+    tbody tr{border-bottom:1px dashed rgba(255,255,255,.12)}
+    a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+    .mailto{display:inline-flex;align-items:center;gap:.5rem;margin-top:10px;background:rgba(255,255,255,.1);
+      border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.6rem .9rem;font-weight:600}
+    .contact-actions{display:flex;flex-wrap:wrap;gap:10px}
+    footer{color:var(--muted);font-size:.95rem;margin-top:14px;text-align:center}
+    @media (max-width:640px){header{grid-template-columns:1fr;text-align:center}.avatar{justify-self:center}
+      .contact-actions{flex-direction:column;align-items:stretch}}
+  </style>
+</head>
+<body>
+
+  
+  
+
+  <main class="container">
+    <nav>
+    <a href="index.html">Home</a>
+    <a href="contact.html">Contact Me</a>
+  </nav>
+    <header class="card">
+      <img class="avatar" src="myphoto.jpg" alt="Profile Photo" />
+      <div>
+        <h1>Sally Nedal Khalil Nashwan</h1>
+        <p class="meta">Major: <strong>Cybersecurity</strong> — Year: <strong>Third Year</strong></p>
+        <div>
+          <span class="tag">Python</span>
+          <span class="tag">C++</span>
+          <span class="tag">JavaScript</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>Soft Skills</h2>
+      <ul>
+        <li>Teamwork</li><li>Analytical Thinking</li><li>Problem Solving</li><li>Communication</li><li>Adaptability</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Favorite Tools and Languages</h2>
+      <table>
+        <thead><tr><th>Name</th><th>Official Website</th></tr></thead>
+        <tbody>
+          <tr><td>Python</td><td><a href="https://www.python.org" target="_blank">python.org</a></td></tr>
+          <tr><td>C++</td><td><a href="https://isocpp.org" target="_blank">isocpp.org</a></td></tr>
+          <tr><td>JavaScript</td><td><a href="https://developer.mozilla.org/docs/Web/JavaScript" target="_blank">MDN JavaScript</a></td></tr>
+          <tr><td>Wireshark</td><td><a href="https://www.wireshark.org" target="_blank">wireshark.org</a></td></tr>
+          <tr><td>Kali Linux</td><td><a href="https://www.kali.org" target="_blank">kali.org</a></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Where Do I See Myself in 4 Years?</h2>
+      <p>
+        In four years, I see myself working as a Penetration Tester with strong skills in Python-based security tools.
+        I’ll have professional certifications like OSCP and solid experience in Digital Forensics and incident analysis.
+        My goal is to enhance cybersecurity practices in the region through research and practical work. I also plan to share
+        knowledge by writing technical articles and mentoring new learners while pursuing a Master’s in Cloud Security.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Contact</h2>
+      <div class="contact-actions">
+  <a class="mailto" href="mailto:snnashwan22@cit.just.edu.jo?subject=Hello%20Sally&body=Hi%20Sally,">✉️ Email Me</a>
+  <a class="mailto" href="tel:+962780738097">📞 Call: +962 78 073 8097</a>
+</div>
+
+      <footer>University ID: <strong>162384</strong></footer>
+    </section>
+  </main>
+</body>
+</html>
